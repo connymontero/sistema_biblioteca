@@ -2,7 +2,7 @@
 
 Aplicación web para administrar el catálogo de una biblioteca: libros, editoriales y géneros, con inicio de sesión y paneles de administración.
 
-Proyecto desarrollado en la carrera de Ingeniería en Informática (INACAP).
+Proyecto en equipo desarrollado en la carrera de Ingeniería en Informática (INACAP).
 
 <!-- Agrega aquí una captura del panel de libros:
 ![Panel de libros](docs/panel-libros.png) -->
@@ -58,6 +58,9 @@ biblioteca_app/    Modelos, formularios, vistas, URLs y plantillas de cada panel
 - Organizar plantillas reutilizables (encabezado, pie, modales) con herencia de plantillas.
 - Exponer un endpoint REST con autenticación por token.
 
-## Autora
+## Equipo
 
-Constanza Montero · [GitHub](https://github.com/connymontero) · [LinkedIn](https://www.linkedin.com/in/constanza-alejandra-montero-flores-5157942ba)
+Proyecto desarrollado en equipo por:
+
+- Constanza Montero · [GitHub](https://github.com/connymontero) · [LinkedIn](https://www.linkedin.com/in/constanza-alejandra-montero-flores-5157942ba)
+- Luis Contreras
